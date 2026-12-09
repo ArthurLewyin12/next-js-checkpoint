@@ -1,0 +1,65 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.input {
+  padding: 11px 12px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.input:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+}
+
+.button {
+  align-self: flex-start;
+  padding: 11px 22px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--ink);
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--green);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.success {
+  color: var(--green);
+  font-weight: 500;
+}
+
+.error {
+  color: #b3261e;
+  font-weight: 500;
+}

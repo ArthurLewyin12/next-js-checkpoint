@@ -1,0 +1,66 @@
+.nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 16px;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  padding: 0 12px;
+  /* only the bar itself can be clicked, not the empty space around it */
+  pointer-events: none;
+}
+
+.list {
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  list-style: none;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(26, 26, 25, 0.08);
+  pointer-events: auto;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 9px;
+}
+
+.link:hover {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.active {
+  color: var(--white);
+  background: var(--ink);
+}
+
+.active:hover {
+  color: var(--white);
+  background: var(--ink);
+}
+
+/* on a phone only the icons are shown, the names are read by screen readers */
+@media (max-width: 520px) {
+  .label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .link {
+    padding: 11px 16px;
+  }
+}

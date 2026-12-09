@@ -1,0 +1,104 @@
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hello {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: var(--green);
+}
+
+.text {
+  margin-top: 14px;
+  max-width: 480px;
+  line-height: 1.6;
+}
+
+/* no photo for now, so a circle with the initials */
+.avatar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 112px;
+  height: 112px;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--white);
+  background: var(--green);
+  border-radius: 50%;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.primary,
+.secondary {
+  padding: 11px 18px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 9px;
+}
+
+.primary {
+  color: var(--white);
+  background: var(--ink);
+}
+
+.primary:hover {
+  background: var(--green);
+}
+
+.secondary {
+  border: 1px solid var(--ink);
+}
+
+.secondary:hover {
+  background: var(--white);
+}
+
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.more {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.more:hover {
+  text-decoration: underline;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    flex-direction: column-reverse;
+  }
+
+  .avatar {
+    width: 84px;
+    height: 84px;
+    font-size: 28px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

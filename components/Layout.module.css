@@ -1,0 +1,21 @@
+.main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 64px 20px 32px;
+}
+
+.footer {
+  max-width: 680px;
+  margin: 0 auto;
+  /* space at the bottom so the navbar doesn't hide the footer */
+  padding: 24px 20px 120px;
+  font-size: 14px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 480px) {
+  .main {
+    padding-top: 40px;
+  }
+}

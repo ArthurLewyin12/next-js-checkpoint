@@ -1,0 +1,47 @@
+.paragraph {
+  margin-bottom: 14px;
+  line-height: 1.65;
+}
+
+.school {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.schoolName {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.degree {
+  margin-top: 2px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.period {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.skill {
+  padding: 7px 12px;
+  font-size: 15px;
+  font-weight: 500;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
